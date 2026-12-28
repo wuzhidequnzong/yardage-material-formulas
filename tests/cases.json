@@ -1,0 +1,17 @@
+[
+  {"dimensions":[20,15,6],"options":{"material":"fill-dirt"},"expected":{"order_yards":6.388888888888889,"pounds":12937.5,"single_axle":1}},
+  {"dimensions":[10,10,3],"options":{"material":"cubic-yard"},"expected":{"net_feet":25,"order_yards":1.0185185185185186,"bags":{"0.5 ft3 bag":55}}},
+  {"dimensions":[40,12,4],"options":{"material":"gravel"},"expected":{"order_yards":6.518518518518518,"pounds":18480,"bags":{"50 lb bag":370}}},
+  {"dimensions":[3,3,3],"options":{"material":"gravel","variant":"pea-gravel","length_unit":"yd","width_unit":"ft","depth_unit":"in","waste_pct":0,"compaction_pct":0}},
+  {"dimensions":[20,15,3],"options":{"material":"gravel","variant":"road-base","price_per_unit":40,"price_basis":"us_short_ton"}},
+  {"dimensions":[20,15,3],"options":{"material":"asphalt"}},
+  {"dimensions":[3,3,3],"options":{"material":"concrete","length_unit":"ft","width_unit":"ft","depth_unit":"ft","waste_pct":0},"expected":{"order_yards":1,"pounds":4050,"bags":{"40 lb bag":90,"60 lb bag":60,"80 lb bag":45}}},
+  {"dimensions":[10,10,3],"options":{"material":"mulch","price_basis":"bag","bag_label":"2 ft3 bag","price_per_unit":4}},
+  {"dimensions":[1,1,1],"options":{"material":"mulch","variant":"bark","length_unit":"m","width_unit":"m","depth_unit":"m"}},
+  {"dimensions":[3,3,3],"options":{"material":"topsoil","length_unit":"ft","width_unit":"ft","depth_unit":"ft","waste_pct":0},"expected":{"us_short_tons":1.08,"bags":{"40 lb bag (0.75 ft3)":36}}},
+  {"dimensions":[10,10,1],"options":{"material":"sand"}},
+  {"dimensions":[10,10,1],"options":{"material":"sand","variant":"play-sand","density_lb_ft3":120}},
+  {"dimensions":[20,15,6],"options":{"material":"fill-dirt","variant":"structural-compacted","waste_pct":5,"compaction_pct":20}},
+  {"dimensions":[20,15,6],"options":{"material":"fill-dirt","variant":"damp-clay","price_per_unit":70,"price_basis":"metric_ton"}},
+  {"dimensions":[0,5,2],"options":{"material":"cubic-yard","waste_pct":0},"expected":{"order_yards":0,"single_axle":0}}
+]
