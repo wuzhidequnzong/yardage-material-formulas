@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "density_units": "lb/ft3",
+  "source_checked": "2026-12-28",
+  "truck_capacities_yd3": {
+    "single_axle": 10,
+    "tandem_axle": 14
+  },
+  "materials": [
+    {
+      "material": "cubic-yard",
+      "variant": "generic",
+      "density_lb_ft3": 100,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "0.5 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 0.5
+        },
+        {
+          "label": "0.75 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 0.75
+        },
+        {
+          "label": "1 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 1
+        },
+        {
+          "label": "2 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 2
+        },
+        {
+          "label": "3 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 3
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/cubic-yard-calculator",
+      "notes": "Illustrative generic density; specify local supplier density for actual weight."
+    },
+    {
+      "material": "gravel",
+      "variant": "crushed-stone-57",
+      "density_lb_ft3": 105,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "50 lb bag",
+          "basis": "weight_lb",
+          "size": 50
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/gravel-calculator",
+      "notes": ""
+    },
+    {
+      "material": "gravel",
+      "variant": "pea-gravel",
+      "density_lb_ft3": 100,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "50 lb bag",
+          "basis": "weight_lb",
+          "size": 50
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/gravel-calculator",
+      "notes": ""
+    },
+    {
+      "material": "gravel",
+      "variant": "road-base",
+      "density_lb_ft3": 111,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "50 lb bag",
+          "basis": "weight_lb",
+          "size": 50
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/gravel-calculator",
+      "notes": "Crusher run with fines."
+    },
+    {
+      "material": "asphalt",
+      "variant": "hma",
+      "density_lb_ft3": 145,
+      "default_allowance_pct": 10,
+      "bags": [],
+      "source_url": "https://yardagecalcs.com/asphalt-calculator",
+      "notes": "Compacted hot-mix asphalt; order overrun is not loose screed thickness."
+    },
+    {
+      "material": "concrete",
+      "variant": "normal-weight",
+      "density_lb_ft3": 150,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "40 lb bag",
+          "basis": "volume_ft3",
+          "size": 0.3
+        },
+        {
+          "label": "60 lb bag",
+          "basis": "volume_ft3",
+          "size": 0.45
+        },
+        {
+          "label": "80 lb bag",
+          "basis": "volume_ft3",
+          "size": 0.6
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/concrete-calculator",
+      "notes": "Premix yields, not bag weight divided by 150 lb/ft3."
+    },
+    {
+      "material": "mulch",
+      "variant": "hardwood-bark",
+      "density_lb_ft3": 35,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "2 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 2
+        },
+        {
+          "label": "3 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 3
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/mulch-calculator",
+      "notes": ""
+    },
+    {
+      "material": "mulch",
+      "variant": "bark",
+      "density_lb_ft3": 30,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "2 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 2
+        },
+        {
+          "label": "3 ft3 bag",
+          "basis": "volume_ft3",
+          "size": 3
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/mulch-calculator",
+      "notes": ""
+    },
+    {
+      "material": "topsoil",
+      "variant": "screened-loam",
+      "density_lb_ft3": 80,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "40 lb bag (0.75 ft3)",
+          "basis": "volume_ft3",
+          "size": 0.75
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/topsoil-calculator",
+      "notes": "80 lb/ft3 = 1.08 US short tons/yd3; retail 40 lb bags use stated 0.75 ft3 nominal yield."
+    },
+    {
+      "material": "sand",
+      "variant": "paver-sand",
+      "density_lb_ft3": 100,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "50 lb bag",
+          "basis": "weight_lb",
+          "size": 50
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/sand-calculator",
+      "notes": ""
+    },
+    {
+      "material": "sand",
+      "variant": "play-sand",
+      "density_lb_ft3": 100,
+      "default_allowance_pct": 10,
+      "bags": [
+        {
+          "label": "50 lb bag",
+          "basis": "weight_lb",
+          "size": 50
+        }
+      ],
+      "source_url": "https://yardagecalcs.com/sand-calculator",
+      "notes": ""
+    },
+    {
+      "material": "fill-dirt",
+      "variant": "screened-dry-loose",
+      "density_lb_ft3": 75,
+      "default_allowance_pct": 15,
+      "bags": [],
+      "source_url": "https://yardagecalcs.com/fill-dirt-calculator",
+      "notes": "Loose delivered fill; +15% default order allowance for compaction/settling; field range 15-25%."
+    },
+    {
+      "material": "fill-dirt",
+      "variant": "structural-compacted",
+      "density_lb_ft3": 95,
+      "default_allowance_pct": 20,
+      "bags": [],
+      "source_url": "https://yardagecalcs.com/fill-dirt-calculator",
+      "notes": "Compacted material density; use actual delivered density for purchased tonnage."
+    },
+    {
+      "material": "fill-dirt",
+      "variant": "damp-clay",
+      "density_lb_ft3": 110,
+      "default_allowance_pct": 20,
+      "bags": [],
+      "source_url": "https://yardagecalcs.com/fill-dirt-calculator",
+      "notes": "Density varies with moisture; confirm supplier payload."
+    }
+  ]
+}

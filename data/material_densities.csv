@@ -1,0 +1,23 @@
+material,variant,density_lb_ft3,default_allowance_pct,bag_label,bag_basis,bag_size,source_url,notes
+cubic-yard,generic,100,10,0.5 ft3 bag,volume_ft3,0.5,https://yardagecalcs.com/cubic-yard-calculator,Illustrative generic density; specify local supplier density for actual weight.
+cubic-yard,generic,100,10,0.75 ft3 bag,volume_ft3,0.75,https://yardagecalcs.com/cubic-yard-calculator,Illustrative generic density; specify local supplier density for actual weight.
+cubic-yard,generic,100,10,1 ft3 bag,volume_ft3,1,https://yardagecalcs.com/cubic-yard-calculator,Illustrative generic density; specify local supplier density for actual weight.
+cubic-yard,generic,100,10,2 ft3 bag,volume_ft3,2,https://yardagecalcs.com/cubic-yard-calculator,Illustrative generic density; specify local supplier density for actual weight.
+cubic-yard,generic,100,10,3 ft3 bag,volume_ft3,3,https://yardagecalcs.com/cubic-yard-calculator,Illustrative generic density; specify local supplier density for actual weight.
+gravel,crushed-stone-57,105,10,50 lb bag,weight_lb,50,https://yardagecalcs.com/gravel-calculator,
+gravel,pea-gravel,100,10,50 lb bag,weight_lb,50,https://yardagecalcs.com/gravel-calculator,
+gravel,road-base,111,10,50 lb bag,weight_lb,50,https://yardagecalcs.com/gravel-calculator,Crusher run with fines.
+asphalt,hma,145,10,,,,https://yardagecalcs.com/asphalt-calculator,Compacted hot-mix asphalt; order overrun is not loose screed thickness.
+concrete,normal-weight,150,10,40 lb bag,volume_ft3,0.3,https://yardagecalcs.com/concrete-calculator,"Premix yields, not bag weight divided by 150 lb/ft3."
+concrete,normal-weight,150,10,60 lb bag,volume_ft3,0.45,https://yardagecalcs.com/concrete-calculator,"Premix yields, not bag weight divided by 150 lb/ft3."
+concrete,normal-weight,150,10,80 lb bag,volume_ft3,0.6,https://yardagecalcs.com/concrete-calculator,"Premix yields, not bag weight divided by 150 lb/ft3."
+mulch,hardwood-bark,35,10,2 ft3 bag,volume_ft3,2,https://yardagecalcs.com/mulch-calculator,
+mulch,hardwood-bark,35,10,3 ft3 bag,volume_ft3,3,https://yardagecalcs.com/mulch-calculator,
+mulch,bark,30,10,2 ft3 bag,volume_ft3,2,https://yardagecalcs.com/mulch-calculator,
+mulch,bark,30,10,3 ft3 bag,volume_ft3,3,https://yardagecalcs.com/mulch-calculator,
+topsoil,screened-loam,80,10,40 lb bag (0.75 ft3),volume_ft3,0.75,https://yardagecalcs.com/topsoil-calculator,80 lb/ft3 = 1.08 US short tons/yd3; retail 40 lb bags use stated 0.75 ft3 nominal yield.
+sand,paver-sand,100,10,50 lb bag,weight_lb,50,https://yardagecalcs.com/sand-calculator,
+sand,play-sand,100,10,50 lb bag,weight_lb,50,https://yardagecalcs.com/sand-calculator,
+fill-dirt,screened-dry-loose,75,15,,,,https://yardagecalcs.com/fill-dirt-calculator,Loose delivered fill; +15% default order allowance for compaction/settling; field range 15-25%.
+fill-dirt,structural-compacted,95,20,,,,https://yardagecalcs.com/fill-dirt-calculator,Compacted material density; use actual delivered density for purchased tonnage.
+fill-dirt,damp-clay,110,20,,,,https://yardagecalcs.com/fill-dirt-calculator,Density varies with moisture; confirm supplier payload.

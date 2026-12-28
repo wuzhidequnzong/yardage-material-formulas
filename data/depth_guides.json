@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "depth_units": "in",
+  "allowance_units": "percent_of_net_volume",
+  "truck_capacities_yd3": {
+    "single_axle": 10,
+    "tandem_axle": 14
+  },
+  "guides": [
+    {
+      "material": "gravel",
+      "project_type": "new-driveway",
+      "recommended_depth_in": {
+        "min": 6,
+        "max": 8
+      },
+      "default_allowance_pct": 10,
+      "note": "Full-depth gravel driveway",
+      "source_url": "https://yardagecalcs.com/gravel-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "gravel",
+      "project_type": "driveway-refresh",
+      "recommended_depth_in": {
+        "min": 2,
+        "max": 3
+      },
+      "default_allowance_pct": 10,
+      "note": "Existing driveway top-up",
+      "source_url": "https://yardagecalcs.com/gravel-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "gravel",
+      "project_type": "walkway",
+      "recommended_depth_in": {
+        "min": 3,
+        "max": 4
+      },
+      "default_allowance_pct": 10,
+      "note": "Compacted pedestrian path",
+      "source_url": "https://yardagecalcs.com/gravel-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "asphalt",
+      "project_type": "residential-driveway",
+      "recommended_depth_in": {
+        "min": 2,
+        "max": 3
+      },
+      "default_allowance_pct": 10,
+      "note": "Finished compacted lift thickness",
+      "source_url": "https://yardagecalcs.com/asphalt-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "asphalt",
+      "project_type": "heavy-traffic",
+      "recommended_depth_in": {
+        "min": 3,
+        "max": 4
+      },
+      "default_allowance_pct": 10,
+      "note": "Confirm pavement design with engineer",
+      "source_url": "https://yardagecalcs.com/asphalt-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "concrete",
+      "project_type": "sidewalk",
+      "recommended_depth_in": {
+        "min": 4,
+        "max": 4
+      },
+      "default_allowance_pct": 10,
+      "note": "Typical sidewalk slab",
+      "source_url": "https://yardagecalcs.com/concrete-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "concrete",
+      "project_type": "residential-driveway",
+      "recommended_depth_in": {
+        "min": 4,
+        "max": 6
+      },
+      "default_allowance_pct": 10,
+      "note": "Check reinforcement and local code",
+      "source_url": "https://yardagecalcs.com/concrete-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "mulch",
+      "project_type": "flower-bed",
+      "recommended_depth_in": {
+        "min": 2,
+        "max": 3
+      },
+      "default_allowance_pct": 10,
+      "note": "Keep mulch off trunks/root flares",
+      "source_url": "https://yardagecalcs.com/mulch-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "mulch",
+      "project_type": "weed-suppression",
+      "recommended_depth_in": {
+        "min": 3,
+        "max": 4
+      },
+      "default_allowance_pct": 10,
+      "note": "Avoid burying plant crowns",
+      "source_url": "https://yardagecalcs.com/mulch-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "topsoil",
+      "project_type": "lawn-topdress",
+      "recommended_depth_in": {
+        "min": 0.25,
+        "max": 0.5
+      },
+      "default_allowance_pct": 10,
+      "note": "Thin lawn topdressing",
+      "source_url": "https://yardagecalcs.com/topsoil-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "topsoil",
+      "project_type": "new-lawn",
+      "recommended_depth_in": {
+        "min": 4,
+        "max": 6
+      },
+      "default_allowance_pct": 10,
+      "note": "Root-zone topsoil",
+      "source_url": "https://yardagecalcs.com/topsoil-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "sand",
+      "project_type": "paver-bedding",
+      "recommended_depth_in": {
+        "min": 1,
+        "max": 1
+      },
+      "default_allowance_pct": 10,
+      "note": "Finished screeded layer",
+      "source_url": "https://yardagecalcs.com/sand-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "sand",
+      "project_type": "sandbox",
+      "recommended_depth_in": {
+        "min": 6,
+        "max": 12
+      },
+      "default_allowance_pct": 10,
+      "note": "Use washed play sand",
+      "source_url": "https://yardagecalcs.com/sand-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    },
+    {
+      "material": "fill-dirt",
+      "project_type": "yard-grading",
+      "recommended_depth_in": {
+        "min": 4,
+        "max": 8
+      },
+      "default_allowance_pct": 15,
+      "note": "Compaction/settling allowance",
+      "source_url": "https://yardagecalcs.com/fill-dirt-calculator",
+      "waste_pct": 0,
+      "compaction_pct": 15
+    },
+    {
+      "material": "fill-dirt",
+      "project_type": "foundation-subgrade",
+      "recommended_depth_in": {
+        "min": 8,
+        "max": 12
+      },
+      "default_allowance_pct": 20,
+      "note": "Compact in lifts; engineered spec takes precedence",
+      "source_url": "https://yardagecalcs.com/fill-dirt-calculator",
+      "waste_pct": 0,
+      "compaction_pct": 20
+    },
+    {
+      "material": "cubic-yard",
+      "project_type": "general-cover",
+      "recommended_depth_in": {
+        "min": 2,
+        "max": 4
+      },
+      "default_allowance_pct": 10,
+      "note": "Illustrative range; select material-specific guide",
+      "source_url": "https://yardagecalcs.com/cubic-yard-calculator",
+      "waste_pct": 10,
+      "compaction_pct": 0
+    }
+  ]
+}
